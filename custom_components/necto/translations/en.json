@@ -1,0 +1,8 @@
+{
+  "config": {
+    "step": {"user": {"title": "Necto Sensor", "description": "Sign in with your Necto app account.",
+      "data": {"email": "Email", "password": "Password"}}},
+    "error": {"invalid_auth": "Invalid email or password", "cannot_connect": "Cannot reach Necto cloud"},
+    "abort": {"already_configured": "This account is already configured"}
+  }
+}
